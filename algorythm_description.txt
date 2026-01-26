@@ -1,0 +1,9 @@
+1.Generate random gender for employee
+2.choose name from list of names depending on employee gender using getRandomItem function
+3.choose surname from list of surnames using getRandomItem function
+4. generate random age in max/min range and exclude it from current date
+to get employee's date of birth
+5. choose random workload from workload list using getRandomItem function
+6. collect all of data into one list using generateEmployee function
+7. generate n count of employees using generateEmployees loop function
+9. generate everything with run.js file including dToIn requirements
