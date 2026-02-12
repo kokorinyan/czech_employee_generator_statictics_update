@@ -1,5 +1,6 @@
 
 import {generateEmployees} from "./employeeGenerator.js";
+import {getEmployeeStatistics} from "./employeeStatistics.js";
 
 
 export function main(dToIn){
@@ -8,5 +9,9 @@ export function main(dToIn){
     const maxAge = dToIn.age.max
 
 
-    return generateEmployees(count, minAge, maxAge)
+    const employees = generateEmployees(count, minAge, maxAge)
+    const statistics = getEmployeeStatistics(employees)
+
+    return {employees, statistics}
 }
+

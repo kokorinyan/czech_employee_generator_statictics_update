@@ -9,5 +9,6 @@ const dToIn = {
         max: 35
     }
 }
-
-console.log(main(dToIn))
+const dToOut = main(dToIn)
+// unpacks objects
+console.log(JSON.stringify(dToOut, null, 2))

@@ -6,4 +6,7 @@ to get employee's date of birth
 5. choose random workload from workload list using getRandomItem function
 6. collect all of data into one list using generateEmployee function
 7. generate n count of employees using generateEmployees loop function
-9. generate everything with run.js file including dToIn requirements
+
+8.count each employee age using calculateAge function inside employee statistics js
+9. get employee statistics and sort them by their workload using getEmployeeStatistics function
+10. generate employee list and statistics to console with run.js file including dToIn requirements
